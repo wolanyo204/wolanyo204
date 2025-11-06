@@ -9,7 +9,7 @@
 ### 🚀 About Me
 I’m a motivated learner exploring backend development and cybersecurity.  
 I enjoy learning how systems work and creating simple, secure apps.  
-I’m still new to the tech space — this is my first week of learning — but I’m excited to grow and build real-world skills one step at a time.
+I’m still new to the tech space but I’m excited to grow and build real-world skills one step at a time.
 
 ---
 
